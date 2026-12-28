@@ -11,8 +11,8 @@ JS,
 
 JSON
 ## Chart
-_________________
-|Release|Latest?|
-|1.0    |V
+| Release | Latest? |
+| 1.0 | V |
+
 ## How to create PotentiaMod mods using this builder?
 See [CONTRIBUTING.md](/CONTRIBUTING.md).
